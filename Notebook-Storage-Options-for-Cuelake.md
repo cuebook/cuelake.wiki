@@ -1,5 +1,10 @@
 ### Github
 
+Go to `/zeppelin/` and place you git repo:
+```bash
+git clone <remote repo> 
+```
+
 Go to file `/zeppelin/conf/zeppelin-conf.xml` and add:
 ```xml
 <property>
@@ -13,11 +18,12 @@ Go to file `/zeppelin/conf/zeppelin-conf.xml` and add:
   <value>org.apache.zeppelin.notebook.repo.GitHubNotebookRepo</value>
   <description>notebook persistence layer implementation</description>
 </property>
-```
 
-Go to `/zeppelin/` and place you git repo:
-```bash
-git clone <remote repo> notebook
+<property>
+  <name>zeppelin.notebook.dir</name>
+  <value>YOUR_GIT_CLONED_DIRECTORY</value>
+  <description>notebook persistence layer implementation</description>
+</property>
 ```
 
 For auto push on commit:
