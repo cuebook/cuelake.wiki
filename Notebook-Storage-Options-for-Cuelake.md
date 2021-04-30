@@ -15,6 +15,7 @@ Go to file `/zeppelin/conf/zeppelin-conf.xml` and add:
 </property>
 ```
 
+Go to `/zeppelin/` and place you git repo:
 ```bash
 git clone <remote repo> notebook
 ```
