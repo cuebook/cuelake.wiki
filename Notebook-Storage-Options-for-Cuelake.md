@@ -3,7 +3,7 @@ Go to file `/zeppelin/conf/zeppelin-site.xml` and add
 ```xml
 <property>
   <name>zeppelin.notebook.git.remote.access-token</name>
-  <value>ghp_yKH9q9fCqQWwgD0BX0l8Cg1KLm2U0Rul</value>     <!-- REPLACE WITH YOUR TOKEN -->
+  <value></value>     <!-- REPLACE WITH YOUR TOKEN -->
   <description>from https://github.com/settings/tokens</description>
 </property>
 
