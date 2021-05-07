@@ -24,6 +24,12 @@ Go to file `/zeppelin/conf/zeppelin-conf.xml` and add:
   <value>YOUR_GIT_CLONED_DIRECTORY</value>
   <description>notebook persistence layer implementation</description>
 </property>
+
+<property>
+  <name>zeppelin.notebook.git.remote.username</name>
+  <value>GITHUB_USERNAME</value>
+  <description>remote Git repository username</description>
+</property>
 ```
 
 For auto push on commit:
