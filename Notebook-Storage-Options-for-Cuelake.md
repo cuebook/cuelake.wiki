@@ -39,3 +39,11 @@ Go to your local repo, in the `.git/hooks` folder, and create a `post-commit` fi
 #!/bin/sh
 git push origin master
 ```
+
+For changing `commit` button on notebook to `commit all`:
+Go to your local repo, in the `.git/hooks` folder, and create a `pre-commit` file, make it executable `chmod +x filename`, and add:
+
+```bash
+#!/bin/sh
+git add -A
+```
